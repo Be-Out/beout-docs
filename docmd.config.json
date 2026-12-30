@@ -86,6 +86,11 @@
       ]
     },
     {
+      "title": "BeOut Gym",
+      "path": "/beout-gym/",
+      "icon": "dumbbell"
+    },
+    {
       "title": "Agente de IA",
       "path": "/agente/",
       "icon": "bot"
