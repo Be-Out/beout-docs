@@ -6,3 +6,4 @@ Repo: [Be-Out/beout-move-swift-app](https://github.com/Be-Out/beout-move-swift-a
 
 * [Arquitectura](arquitectura.md) - Stack, targets, capas y gotchas.
 * [Supabase](supabase.md) - Tablas, migraciones y Edge Functions.
+* [Pantallas](pantallas.md) - Inicio, Amigos, Recorridos, Perfil y argumentos de debug.

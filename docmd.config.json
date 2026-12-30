@@ -76,10 +76,24 @@
           "path": "/beout-move/arquitectura"
         },
         {
+          "title": "Pantallas",
+          "path": "/beout-move/pantallas"
+        },
+        {
           "title": "Supabase",
           "path": "/beout-move/supabase"
         }
       ]
+    },
+    {
+      "title": "BeOut Gym",
+      "path": "/beout-gym/",
+      "icon": "dumbbell"
+    },
+    {
+      "title": "Agente de IA",
+      "path": "/agente/",
+      "icon": "bot"
     },
     {
       "title": "Landing",
